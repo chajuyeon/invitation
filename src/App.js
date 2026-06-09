@@ -15,7 +15,7 @@ function App() {
           target="_blank"
           rel="noopener noreferrer"
         >
-          Learn React
+          남윤우는 보아라
         </a>
       </header>
     </div>
